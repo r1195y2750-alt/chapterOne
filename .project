@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>chapterOne</name>
+=======
+	<name>java-println</name>
+>>>>>>> b6cd4bfff202cd23cc28d0881dc9cc6276d0a7ac
 	<comment></comment>
 	<projects>
 	</projects>
